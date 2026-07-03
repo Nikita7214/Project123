@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: 2fafe396f4b5d4a27bfc841750942631
+timeCreated: 1476405074
+licenseType: Store
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 64
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Roboto
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 079562a2708304fd8b2e62c94baa6dc5, type: 3}
+  - {fileID: 12800000, guid: 271f44c2f526544cd8213aca545572fc, type: 3}
+  - {fileID: 12800000, guid: 136169bde196542da8d1a6553134aeed, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,31 @@
+fileFormatVersion: 2
+guid: fce16574930604298abf76c61b4a493a
+timeCreated: 1476405074
+licenseType: Store
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 64
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Roboto
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 079562a2708304fd8b2e62c94baa6dc5, type: 3}
+  - {fileID: 12800000, guid: 271f44c2f526544cd8213aca545572fc, type: 3}
+  - {fileID: 12800000, guid: 80780c33141934e52bc772e7bae45f0c, type: 3}
+  - {fileID: 12800000, guid: dfe71ab36b3fe4dcfbac2e6744bb546c, type: 3}
+  - {fileID: 12800000, guid: 2fafe396f4b5d4a27bfc841750942631, type: 3}
+  - {fileID: 12800000, guid: 8de7d4378a1f843d0aeb165f6fb95acb, type: 3}
+  - {fileID: 12800000, guid: 7634b138ea5674b7889fe4c820721369, type: 3}
+  - {fileID: 12800000, guid: d37ae149e41894f92a239d684a1eb39f, type: 3}
+  - {fileID: 12800000, guid: 730172ca86273451ea5353eab5d1d2e3, type: 3}
+  - {fileID: 12800000, guid: 4899b10b49eaf4df6bb5c51dc37a7160, type: 3}
+  - {fileID: 12800000, guid: 136169bde196542da8d1a6553134aeed, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

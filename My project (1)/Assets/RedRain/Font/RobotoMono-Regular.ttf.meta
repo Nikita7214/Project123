@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: e7d10a903134a4a8fb8d7afafd8dfb05
+timeCreated: 1476405066
+licenseType: Store
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 64
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Roboto Mono
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 6302bf0077604455480757ed8c9aff1d, type: 3}
+  - {fileID: 12800000, guid: 90a359917ed344c42a7bbecf45d73f56, type: 3}
+  - {fileID: 12800000, guid: a50c2932570ee4a199eb9b974041147a, type: 3}
+  - {fileID: 12800000, guid: e4cc3da93c63148b3a5ca29dd97b5aeb, type: 3}
+  - {fileID: 12800000, guid: 31f734aa7e8a14b9183e5ff7da816969, type: 3}
+  - {fileID: 12800000, guid: 59d2d7caf8b2a4947b48e51ada171ba2, type: 3}
+  - {fileID: 12800000, guid: 5da457cea02ea4a9a8c440c14768f165, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
